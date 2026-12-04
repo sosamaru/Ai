@@ -1,6 +1,6 @@
 # AiPro Project Roadmap
 
-Updated: 2026-07-31
+Updated: 2026-12-04 (Lite design only)
 
 ## Project goal
 
@@ -225,3 +225,23 @@ A development task is complete only when implementation, tests, documentation, l
 ## Next priority
 
 Validate PR #74 on Python 3.11, 3.12, and 3.13 and merge only after diagnosis, compilation, canonical PAPER execution, explicit integration tests, and the complete warning-free suite pass. Then run `aipro.cmd doctor --require-pytest` and `aipro.cmd all` on the actual Windows operating machine. After the execution environment is confirmed, continue owner-controlled operational evidence collection: SMTP delivery plus mailbox confirmation, TOTP enrollment plus offline recovery storage, supervised Upbit test-order preflight with real-order creation disabled, and at least 30 calendar days of qualifying Alpaca PAPER evidence. Keep future development on short-lived branches based on the latest `main`; close superseded branches instead of force-merging stale code. Any detached-signature feature must first receive a separate key-management and trust-model review; SHA-256 integrity must not be described as signer authentication.
+
+
+## AiPro Lite V2.0 — 2026-12-04
+
+[모의투자 설계안](docs/AIPRO_LITE_V2.md) · 기존 V2와 독립 · STOPPED
+
+설계 문서 작성. 운영 검증 0/10 (0%). 구현 및 연동 증거가 없어 아래 항목 모두 미검증이다.
+
+- [ ] Data Validator · 결측, 시점, 출처 검증
+- [ ] Batch Processing · 일괄 처리와 중복 방지
+- [ ] Market Regime Detection · 미래 자료 차단
+- [ ] News Intelligence · 사건 중복 및 출처 확인
+- [ ] Expected Value Engine · 비용과 표본 불확실성
+- [ ] Risk Guardian · 한도와 체결 전 재검사
+- [ ] AI Usage Manager · 실제 크레딧 측정과 예산
+- [ ] Strategy Lab · 동일 조건 및 입력 제거 실험
+- [ ] Emergency Stop · 장애 정지와 소유자 재개
+- [ ] Performance Evaluation · 표본 외 평가와 GPT/Pickle 오류 분리
+
+다음 우선순위는 ① 시험 폴더 권한·왕복 및 비용 측정 ② 장부 재생·정지·예약 누락 시험 ③ 전략 비교 및 전진 검증이다. 실계좌 및 외부 주문 경로는 범위에서 제외한다. 각 항목은 시험 결과와 실행 증거를 추가한 뒤에만 완료한다.
